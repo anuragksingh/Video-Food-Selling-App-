@@ -1,0 +1,35 @@
+:root {
+  /* Dark theme colors (default) */
+  --primary-color: #4a90ff;
+  --secondary-color: #2563eb;
+  --background-color: #0a0f1c;
+  --surface-color: #111827;
+  --input-background: #1c2333;
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --border-color: #2d3748;
+  --error-color: #ef4444;
+  --success-color: #10b981;
+  --shadow-color: rgba(0, 0, 0, 0.25);
+  --link-color: #4a90ff;
+  --button-hover: #2563eb;
+
+  /* Common variables */
+  --border-radius: 8px;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Font sizes */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.5rem;
+
+  /* Form specific */
+  --input-height: 2.75rem;
+  --form-width: 400px;
+}
